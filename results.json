@@ -1,0 +1,155 @@
+{
+  "good": {
+    "group_totals_source": [
+      [
+        "EUR",
+        4,
+        850
+      ],
+      [
+        "GBP",
+        2,
+        1600
+      ]
+    ],
+    "group_totals_target": [
+      [
+        "EUR",
+        4,
+        850
+      ],
+      [
+        "GBP",
+        2,
+        1600
+      ]
+    ],
+    "aggregate_reconciliation": true,
+    "missing_keys": [],
+    "extra_keys": [],
+    "target_duplicate_keys": [],
+    "source_duplicate_keys": [],
+    "value_differences": [],
+    "null_ids": [
+      [
+        "source",
+        0
+      ],
+      [
+        "target",
+        0
+      ]
+    ],
+    "passed": true
+  },
+  "offset_duplicate": {
+    "group_totals_source": [
+      [
+        "EUR",
+        4,
+        850
+      ],
+      [
+        "GBP",
+        2,
+        1600
+      ]
+    ],
+    "group_totals_target": [
+      [
+        "EUR",
+        4,
+        850
+      ],
+      [
+        "GBP",
+        2,
+        1600
+      ]
+    ],
+    "aggregate_reconciliation": true,
+    "missing_keys": [
+      [
+        "B"
+      ]
+    ],
+    "extra_keys": [],
+    "target_duplicate_keys": [
+      [
+        "A",
+        2
+      ]
+    ],
+    "source_duplicate_keys": [],
+    "value_differences": [],
+    "null_ids": [
+      [
+        "source",
+        0
+      ],
+      [
+        "target",
+        0
+      ]
+    ],
+    "passed": false
+  },
+  "offset_amount": {
+    "group_totals_source": [
+      [
+        "EUR",
+        4,
+        850
+      ],
+      [
+        "GBP",
+        2,
+        1600
+      ]
+    ],
+    "group_totals_target": [
+      [
+        "EUR",
+        4,
+        850
+      ],
+      [
+        "GBP",
+        2,
+        1600
+      ]
+    ],
+    "aggregate_reconciliation": true,
+    "missing_keys": [],
+    "extra_keys": [],
+    "target_duplicate_keys": [],
+    "source_duplicate_keys": [],
+    "value_differences": [
+      [
+        "A",
+        "EUR",
+        100,
+        "EUR",
+        90
+      ],
+      [
+        "B",
+        "EUR",
+        100,
+        "EUR",
+        110
+      ]
+    ],
+    "null_ids": [
+      [
+        "source",
+        0
+      ],
+      [
+        "target",
+        0
+      ]
+    ],
+    "passed": false
+  }
+}
